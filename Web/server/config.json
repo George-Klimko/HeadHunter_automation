@@ -1,0 +1,23 @@
+{
+  "browser": {
+    "headless": false,
+    "args": [
+      "--window-size=1400,900"
+    ]
+  },
+  "filters": {
+    "salary": "100000",
+    "experience": "noExperience",
+    "employment": "internship",
+    "work": "Frontend-developer"
+  },
+  "viewport": {
+    "width": 1400,
+    "height": 900
+  },
+  "urls": {
+    "headHunter": "https://hh.ru",
+    "loginPage": "https://hh.ru/account/login",
+    "myVacancies": ""
+  }
+}
